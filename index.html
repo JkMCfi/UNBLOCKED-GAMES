@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080910">
+  <meta name="description" content="Discover original browser games and play without downloads at UNBLOCKED ZONE.">
+  <title>UNBLOCKED ZONE — Play Without Limits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="games.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Unblocked Zone home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span>UNBLOCKED<span class="brand-accent">ZONE</span></span>
+    </a>
+    <button class="menu-toggle icon-button" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#games" data-route="games">All Games</a>
+      <a href="#categories" data-route="categories">Categories</a>
+      <a href="#multiplayer" data-route="multiplayer">Multiplayer</a>
+      <a href="#favorites" data-route="favorites">Favorites <span class="nav-count" id="nav-fav-count">0</span></a>
+      <a href="#leaderboard" data-route="leaderboard">Leaderboard</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-trigger" id="search-trigger" aria-label="Search games (Ctrl+K)" title="Search (Ctrl+K)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+      </button>
+      <button class="button button-small button-random" id="nav-random" type="button"><span aria-hidden="true">⚄</span> Random</button>
+    </div>
+  </header>
+  <div class="search-panel" id="search-panel" hidden>
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+      <input id="global-search" type="search" autocomplete="off" placeholder="Search games, genres, tags..." aria-label="Search games">
+      <button class="search-clear" id="search-clear" type="button" aria-label="Clear search">×</button>
+      <kbd>ESC</kbd>
+    </div>
+    <div class="search-suggestions" id="search-suggestions" role="listbox" aria-label="Search suggestions"></div>
+  </div>
+  <main id="app" tabindex="-1">
+    <div class="initial-loading"><span class="loader"></span><span>Loading your game zone…</span></div>
+  </main>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>UNBLOCKED<span class="brand-accent">ZONE</span></span></a>
+    <p>Original browser games. No downloads, no drama.</p>
+    <span>© <span id="year"></span> UNBLOCKED ZONE</span>
+  </footer>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
