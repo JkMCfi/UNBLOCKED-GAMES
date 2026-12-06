@@ -1,41 +1,125 @@
-/* The curated catalog. Only built-in games have playable sources until a source
-   with explicit hosting and embedding permission has been verified. */
-const GAME_CATEGORIES = [
-  "Action", "Adventure", "Arcade", "Racing", "Puzzle", "Sports",
-  "Multiplayer", "Strategy", "Simulation", "Platformer", "Casual",
-  "Skill", "Retro", "2 Player"
+/* Only playable games with a verified local source/build belong in this catalog. */
+const GAMES = [
+  {
+    id: "neon-snake", title: "Neon Snake", description: "Guide a glowing snake, collect energy and see how long you can survive.",
+    category: "Arcade", thumbnail: "images/games/neon-snake.svg", gameUrl: "builtin:snake",
+    developer: "UNBLOCKED ZONE", sourceUrl: "https://github.com/JkMCfi/UNBLOCKED-GAMES/blob/main/script.js",
+    license: "Project source; repository has no declared license", hostingType: "built-in", verificationStatus: "verified",
+    featured: true, popular: false, multiplayer: false, multiplayerType: "Single-player", multiplayerMode: "none",
+    deviceSupport: "Desktop keyboard and mobile touch controls", mobileSupport: true, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: true, supportsReload: false, supports3D: false,
+    controls: "Arrow keys or WASD; use the on-screen arrows on touch devices.",
+    instructions: "Collect the glowing food to grow. Avoid the walls and your own tail.",
+    tags: ["arcade", "retro", "skill", "snake"], addedDate: "2026-01-08", embedAllowed: true
+  },
+  {
+    id: "merge-2048", title: "Merge 2048", description: "Slide numbered tiles, combine matching values and reach the legendary 2048 tile.",
+    category: "Puzzle", thumbnail: "images/games/merge-2048.svg", gameUrl: "builtin:2048",
+    developer: "UNBLOCKED ZONE", sourceUrl: "https://github.com/JkMCfi/UNBLOCKED-GAMES/blob/main/script.js",
+    license: "Project source; repository has no declared license", hostingType: "built-in", verificationStatus: "verified",
+    featured: true, popular: false, multiplayer: false, multiplayerType: "Single-player", multiplayerMode: "none",
+    deviceSupport: "Desktop keyboard; mobile swipe controls", mobileSupport: true, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: true, supportsReload: false, supports3D: false,
+    controls: "Arrow keys or WASD; swipe the board on touch devices.",
+    instructions: "Slide equal tiles together to merge them. Reach the 2048 tile.",
+    tags: ["numbers", "logic", "brain", "casual"], addedDate: "2026-01-12", embedAllowed: true
+  },
+  {
+    id: "pocket-tic-tac-toe", title: "Pocket Tic-Tac-Toe", description: "A quick, classic head-to-head game for two people sharing one screen.",
+    category: "2 Player", thumbnail: "images/games/pocket-tic-tac-toe.svg", gameUrl: "builtin:ttt",
+    developer: "UNBLOCKED ZONE", sourceUrl: "https://github.com/JkMCfi/UNBLOCKED-GAMES/blob/main/script.js",
+    license: "Project source; repository has no declared license", hostingType: "built-in", verificationStatus: "verified",
+    featured: false, popular: false, multiplayer: true, multiplayerType: "Shared-screen local", multiplayerMode: "local", multiplayerTags: ["local", "two-player", "competitive"], playerCount: { min: 2, max: 2 },
+    deviceSupport: "Desktop and touch devices", mobileSupport: true, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: true, supportsReload: false, supports3D: false,
+    controls: "Take turns selecting a square with the mouse, keyboard, or touch.",
+    instructions: "Place three marks in a row before your opponent does.",
+    tags: ["two player", "local multiplayer", "strategy", "classic"], addedDate: "2026-01-16", embedAllowed: true
+  },
+  {
+    id: "neon-pong", title: "Neon Pong", description: "A fast head-to-head paddle duel for two players sharing a keyboard or touch screen.",
+    category: "2 Player", thumbnail: "images/games/neon-pong.svg", gameUrl: "builtin:pong",
+    developer: "UNBLOCKED ZONE", sourceUrl: "https://github.com/JkMCfi/UNBLOCKED-GAMES/blob/main/script.js",
+    license: "Project source; repository has no declared license", hostingType: "built-in", verificationStatus: "verified",
+    featured: false, popular: false, multiplayer: true, multiplayerType: "Shared-screen local", multiplayerMode: "local", multiplayerTags: ["local", "two-player", "competitive"], playerCount: { min: 2, max: 2 },
+    deviceSupport: "Desktop keyboard; mobile touch buttons", mobileSupport: true, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: true, supportsReload: false, supports3D: false,
+    controls: "Player 1: W/S. Player 2: Up/Down. Touch players' buttons on mobile.",
+    instructions: "Move your paddle to return the ball. First player to 7 points wins the round.",
+    tags: ["two player", "local multiplayer", "arcade", "sports", "reflex"], addedDate: "2026-03-20", embedAllowed: true
+  },
+  {
+    id: "andromeda-invaders", title: "Andromeda Invaders", description: "A distinctive 1980s-inspired space shooter, drawn entirely with HTML Canvas and Web Audio.",
+    category: "Action", thumbnail: "images/games/andromeda-invaders.svg", gameUrl: "games/space-invaders/index.html",
+    developer: "Susam Pal", sourceUrl: "https://github.com/susam/invaders",
+    license: "MIT", hostingType: "self-hosted", verificationStatus: "verified",
+    featured: true, popular: false, multiplayer: false, multiplayerType: "Single-player", multiplayerMode: "none",
+    deviceSupport: "Desktop keyboard; basic mobile touch controls", mobileSupport: true, fullscreenSupport: "Game F key and player fullscreen",
+    supportsFullscreen: true, supportsRestart: false, supportsReload: true, supports3D: false,
+    controls: "Use the displayed keyboard controls; touch controls are available on supported mobile browsers.",
+    instructions: "Defend the planet from incoming waves and survive as long as you can.",
+    tags: ["space", "shooter", "arcade", "invaders"], addedDate: "2026-03-20", embedAllowed: true
+  },
+  {
+    id: "tower-building", title: "Tower Building", description: "Time each drop, stack moving floors and build a skyscraper without losing your lives.",
+    category: "Skill", thumbnail: "images/games/tower-building.svg", gameUrl: "games/tower-building/index.html",
+    developer: "BMQB, Inc. (iamkun)", sourceUrl: "https://github.com/iamkun/tower_game",
+    license: "MIT", hostingType: "self-hosted", verificationStatus: "verified",
+    featured: true, popular: false, multiplayer: false, multiplayerType: "Single-player", multiplayerMode: "none",
+    deviceSupport: "Desktop and touch devices", mobileSupport: true, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: false, supportsReload: true, supports3D: false,
+    controls: "Click, tap, or press the displayed action key to drop each floor.",
+    instructions: "Align each moving floor with the tower. Keep the stack balanced to build higher.",
+    tags: ["tower", "timing", "stacking", "arcade"], addedDate: "2026-03-20", embedAllowed: true
+  },
+  {
+    id: "canvas-tetris", title: "HTML5 Tetris", description: "A compact falling-block puzzle: rotate, place and clear complete rows.",
+    category: "Puzzle", thumbnail: "images/games/canvas-tetris.svg", gameUrl: "games/canvas-tetris/index.html",
+    developer: "Dionysis Zindros", sourceUrl: "https://github.com/dionyziz/canvas-tetris",
+    license: "MIT", hostingType: "self-hosted", verificationStatus: "verified",
+    featured: false, popular: false, multiplayer: false, multiplayerType: "Single-player", multiplayerMode: "none",
+    deviceSupport: "Desktop keyboard", mobileSupport: false, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: false, supportsReload: true, supports3D: false,
+    controls: "Use the keyboard controls shown by the game to move and rotate pieces.",
+    instructions: "Complete horizontal rows to score and keep the falling blocks from reaching the top.",
+    tags: ["blocks", "falling blocks", "puzzle", "retro"], addedDate: "2026-03-20", embedAllowed: true
+  },
+  {
+    id: "coil", title: "Coil", description: "Draw a trail around the drifting orbs and enclose them before they escape.",
+    category: "Action", thumbnail: "images/games/coil.svg", gameUrl: "games/coil/index.html",
+    developer: "Hakim El Hattab", sourceUrl: "https://github.com/leereilly/Coil",
+    license: "MIT", hostingType: "self-hosted", verificationStatus: "verified",
+    featured: true, popular: false, multiplayer: false, multiplayerType: "Single-player", multiplayerMode: "none",
+    deviceSupport: "Desktop mouse and mobile touch input", mobileSupport: true, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: false, supportsReload: true, supports3D: false,
+    controls: "Hold and move the pointer or touch across the playfield to draw your trail.",
+    instructions: "Enclose drifting orbs with your trail before they escape. Avoid letting an orb hit your trail.",
+    tags: ["arcade", "reflex", "canvas", "survival"], addedDate: "2026-03-20", embedAllowed: true
+  },
+  {
+    id: "html5-minesweeper", title: "HTML5 Minesweeper", description: "Clear the minefield using number clues, flags and three difficulty settings.",
+    category: "Puzzle", thumbnail: "images/games/minesweeper.svg", gameUrl: "games/minesweeper/index.html",
+    developer: "Joey van Ommen", sourceUrl: "https://github.com/Joeynoh/HTML5-Minesweeper",
+    license: "MIT", hostingType: "self-hosted", verificationStatus: "verified",
+    featured: false, popular: false, multiplayer: false, multiplayerType: "Single-player", multiplayerMode: "none",
+    deviceSupport: "Desktop mouse; touch flag controls are not provided", mobileSupport: false, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: false, supportsReload: true, supports3D: false,
+    controls: "Reveal a square with the left mouse button. Right-click a revealed square to flag it.",
+    instructions: "Use each revealed number to deduce nearby mines. Flag every mine without opening one.",
+    tags: ["logic", "classic", "mines", "brain"], addedDate: "2026-03-20", embedAllowed: true
+  },
+  {
+    id: "achtung-curve", title: "Achtung die Kurve", description: "Add players, share a keyboard and steer your growing line to survive the arena.",
+    category: "Multiplayer", thumbnail: "images/games/achtung-curve.svg", gameUrl: "games/achtung-curve/index.html",
+    developer: "Mathias Paumgarten and David Strauß", sourceUrl: "https://github.com/stravid/achtung-die-kurve",
+    license: "MIT", hostingType: "self-hosted", verificationStatus: "verified",
+    featured: true, popular: false, multiplayer: true, multiplayerType: "Shared-screen local (2–4 keyboard players)", multiplayerMode: "local", multiplayerTags: ["local", "two-player", "competitive", "party"], playerCount: { min: 2, max: 4 },
+    deviceSupport: "Desktop keyboard; no touch controls", mobileSupport: false, fullscreenSupport: "Player fullscreen",
+    supportsFullscreen: true, supportsRestart: false, supportsReload: true, supports3D: false,
+    controls: "Each player uses their assigned keyboard keys shown in the game lobby.",
+    instructions: "Add 2–4 players, share one keyboard, and steer to avoid every trail.",
+    tags: ["local multiplayer", "two player", "survival", "arcade", "strategy"], addedDate: "2026-03-20", embedAllowed: true
+  }
 ];
 
-const GAMES = [
-  { id: "neon-snake", title: "Neon Snake", description: "Guide a glowing snake, collect energy and see how long you can survive.", category: "Arcade", thumbnail: "", gameUrl: "builtin:snake", sourceUrl: "", featured: true, popular: true, multiplayer: false, tags: ["arcade", "retro", "skill", "snake"], addedDate: "2026-01-08", embedAllowed: true },
-  { id: "merge-2048", title: "Merge 2048", description: "Slide numbered tiles, combine matching values and reach the legendary 2048 tile.", category: "Puzzle", thumbnail: "", gameUrl: "builtin:2048", sourceUrl: "", featured: true, popular: true, multiplayer: false, tags: ["numbers", "logic", "brain", "casual"], addedDate: "2026-01-12", embedAllowed: true },
-  { id: "pocket-tic-tac-toe", title: "Pocket Tic-Tac-Toe", description: "A quick, classic head-to-head game for two people sharing one screen.", category: "2 Player", thumbnail: "", gameUrl: "builtin:ttt", sourceUrl: "", featured: true, popular: true, multiplayer: true, tags: ["two player", "local multiplayer", "strategy", "classic"], addedDate: "2026-01-16", embedAllowed: true },
-  { id: "asteroid-drift", title: "Asteroid Drift", description: "A cosmic arcade flight concept with nimble ships and a field of drifting rocks.", category: "Action", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["space", "arcade", "reflex"], addedDate: "2026-01-18", embedAllowed: false },
-  { id: "moonlit-quest", title: "Moonlit Quest", description: "Explore a quiet fantasy world in this upcoming adventure concept.", category: "Adventure", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["fantasy", "exploration", "story"], addedDate: "2026-01-20", embedAllowed: false },
-  { id: "pixel-sprint", title: "Pixel Sprint", description: "A fast retro platforming concept built around precise jumps and timing.", category: "Platformer", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["retro", "jump", "skill"], addedDate: "2026-01-22", embedAllowed: false },
-  { id: "turbo-trails", title: "Turbo Trails", description: "Take on tight corners and chase clean laps in a top-down racing concept.", category: "Racing", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["cars", "speed", "driving"], addedDate: "2026-01-24", embedAllowed: false },
-  { id: "block-party", title: "Block Party", description: "A colorful falling-block puzzle concept for thoughtful chain reactions.", category: "Puzzle", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["blocks", "logic", "retro"], addedDate: "2026-01-26", embedAllowed: false },
-  { id: "goal-line", title: "Goal Line", description: "A pick-up-and-play football challenge concept focused on sharp shots.", category: "Sports", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["football", "soccer", "aim"], addedDate: "2026-01-28", embedAllowed: false },
-  { id: "kingdom-tactics", title: "Kingdom Tactics", description: "Plan each move carefully in this turn-based kingdom strategy concept.", category: "Strategy", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["tactics", "turn-based", "fantasy"], addedDate: "2026-01-30", embedAllowed: false },
-  { id: "tiny-farm-days", title: "Tiny Farm Days", description: "Grow a peaceful little farm in this cozy simulation concept.", category: "Simulation", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["farming", "cozy", "relaxing"], addedDate: "2026-02-01", embedAllowed: false },
-  { id: "orbit-dash", title: "Orbit Dash", description: "Weave between orbital hazards in a one-button reflex game concept.", category: "Skill", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["space", "reflex", "one button"], addedDate: "2026-02-03", embedAllowed: false },
-  { id: "mystery-mansion", title: "Mystery Mansion", description: "Search a mysterious old house for clues in this adventure concept.", category: "Adventure", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["mystery", "exploration", "puzzle"], addedDate: "2026-02-05", embedAllowed: false },
-  { id: "neon-hoops", title: "Neon Hoops", description: "Line up a perfect shot in this arcade basketball concept.", category: "Sports", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["basketball", "arcade", "aim"], addedDate: "2026-02-07", embedAllowed: false },
-  { id: "drift-city", title: "Drift City", description: "Slide through a neon city in this high-speed driving concept.", category: "Racing", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["drifting", "cars", "neon"], addedDate: "2026-02-09", embedAllowed: false },
-  { id: "gem-garden", title: "Gem Garden", description: "Match sparkling gems and clear the board in this casual puzzle concept.", category: "Casual", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["match", "gems", "relaxing"], addedDate: "2026-02-11", embedAllowed: false },
-  { id: "shadow-runner", title: "Shadow Runner", description: "Dodge obstacles and keep moving in this action platformer concept.", category: "Action", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["runner", "reflex", "platform"], addedDate: "2026-02-13", embedAllowed: false },
-  { id: "deep-sea-dive", title: "Deep Sea Dive", description: "Descend into the blue and discover hidden places in this exploration concept.", category: "Adventure", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["ocean", "exploration", "discovery"], addedDate: "2026-02-15", embedAllowed: false },
-  { id: "mini-golf-club", title: "Mini Golf Club", description: "Read the angles and find the cup in this friendly golf concept.", category: "Sports", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["golf", "aim", "casual"], addedDate: "2026-02-17", embedAllowed: false },
-  { id: "sudoku-spark", title: "Sudoku Spark", description: "Fill every row, column and box in this number puzzle concept.", category: "Puzzle", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["numbers", "logic", "brain"], addedDate: "2026-02-19", embedAllowed: false },
-  { id: "castle-defense", title: "Castle Defense", description: "Protect the gates with smart upgrades in this strategy concept.", category: "Strategy", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["defense", "tactics", "fantasy"], addedDate: "2026-02-21", embedAllowed: false },
-  { id: "cloud-climber", title: "Cloud Climber", description: "Hop between floating platforms in this vertical platforming concept.", category: "Platformer", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["jump", "sky", "skill"], addedDate: "2026-02-23", embedAllowed: false },
-  { id: "retro-rally", title: "Retro Rally", description: "A throwback racing concept with colorful tracks and quick turns.", category: "Retro", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["classic", "racing", "pixel"], addedDate: "2026-02-25", embedAllowed: false },
-  { id: "bubble-bloom", title: "Bubble Bloom", description: "Pop groups of matching bubbles in this easygoing arcade concept.", category: "Arcade", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["bubbles", "aim", "casual"], addedDate: "2026-02-27", embedAllowed: false },
-  { id: "air-hockey-duel", title: "Air Hockey Duel", description: "A shared-screen paddle sports concept for two quick competitors.", category: "Multiplayer", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["two player", "sports", "local"], addedDate: "2026-03-01", embedAllowed: false },
-  { id: "word-wizard", title: "Word Wizard", description: "Find the hidden words in this language and pattern puzzle concept.", category: "Puzzle", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["words", "brain", "casual"], addedDate: "2026-03-03", embedAllowed: false },
-  { id: "city-builder-lite", title: "City Builder Lite", description: "Shape a little skyline in this relaxed city-building concept.", category: "Simulation", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["building", "city", "creative"], addedDate: "2026-03-05", embedAllowed: false },
-  { id: "lava-leap", title: "Lava Leap", description: "Time every jump across a dangerous volcanic landscape in this skill concept.", category: "Skill", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["timing", "jump", "reflex"], addedDate: "2026-03-07", embedAllowed: false },
-  { id: "pixel-pets", title: "Pixel Pets", description: "Care for a tiny digital companion in this cozy casual concept.", category: "Casual", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["pets", "cozy", "retro"], addedDate: "2026-03-09", embedAllowed: false },
-  { id: "starship-squad", title: "Starship Squad", description: "A cooperative space mission concept planned for shared-screen play.", category: "Multiplayer", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["co-op", "space", "team"], addedDate: "2026-03-11", embedAllowed: false },
-  { id: "classic-checkers", title: "Classic Checkers", description: "A familiar board-game concept for two players sharing a screen.", category: "2 Player", thumbnail: "", gameUrl: "", sourceUrl: "", featured: false, popular: false, multiplayer: false, tags: ["board game", "two player", "strategy"], addedDate: "2026-03-13", embedAllowed: false }
-];
+const GAME_CATEGORIES = ["Action", "Adventure", "Arcade", "Racing", "Puzzle", "Sports", "Multiplayer", "Strategy", "Simulation", "Platformer", "Casual", "Skill", "Retro", "2 Player"];

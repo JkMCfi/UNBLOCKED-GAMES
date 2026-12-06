@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b1740"/><stop offset="1" stop-color="#102333"/></linearGradient></defs>
+  <rect width="360" height="220" rx="18" fill="url(#bg)"/><rect x="99" y="32" width="162" height="156" rx="16" fill="#101321" stroke="#6850a6"/>
+  <path d="M153 43v134M207 43v134M110 84h140M110 136h140" stroke="#8c78d9" stroke-width="3" opacity=".75"/>
+  <g fill="none" stroke-linecap="round" stroke-width="7"><path d="m120 52 23 23m0-23-23 23m96 54 23 23m0-23-23 23" stroke="#00e5ff"/><circle cx="180" cy="110" r="15" stroke="#ff69bd"/><circle cx="126" cy="161" r="14" stroke="#ff69bd"/><path d="m174 151 22 22m0-22-22 22" stroke="#00e5ff"/></g>
+  <text x="24" y="32" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">POCKET DUEL</text>
+</svg>

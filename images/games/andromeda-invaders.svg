@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#09112e"/><stop offset="1" stop-color="#171044"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5"/></filter></defs>
+  <rect width="360" height="220" rx="18" fill="url(#bg)"/><g fill="#c5c6ff"><circle cx="41" cy="59" r="1.5"/><circle cx="94" cy="43" r="1"/><circle cx="300" cy="52" r="1.5"/><circle cx="331" cy="99" r="1"/><circle cx="45" cy="150" r="1"/><circle cx="264" cy="33" r="1"/></g>
+  <g fill="#ff55ce" opacity=".25" filter="url(#glow)"><path d="M79 76h22v12h9v12h-9v12h-7v-7H86v7h-7v-12h-9V88h9z"/><path d="M145 76h22v12h9v12h-9v12h-7v-7h-8v7h-7v-12h-9V88h9z"/><path d="M211 76h22v12h9v12h-9v12h-7v-7h-8v7h-7v-12h-9V88h9z"/></g>
+  <g fill="#ff83e0"><path d="M79 76h22v12h9v12h-9v12h-7v-7H86v7h-7v-12h-9V88h9z"/><path d="M145 76h22v12h9v12h-9v12h-7v-7h-8v7h-7v-12h-9V88h9z"/><path d="M211 76h22v12h9v12h-9v12h-7v-7h-8v7h-7v-12h-9V88h9z"/></g>
+  <path d="M175 157v-26l-18 17v-8l-13 12 13 12v-8z" fill="#00e5ff"/><path d="M177 184v-22" stroke="#00e5ff" stroke-width="4" stroke-linecap="round"/>
+  <text x="24" y="32" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">ANDROMEDA INVADERS</text>
+</svg>

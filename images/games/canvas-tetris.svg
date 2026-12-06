@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#131a3b"/><stop offset="1" stop-color="#25113a"/></linearGradient></defs>
+  <rect width="360" height="220" rx="18" fill="url(#bg)"/><rect x="111" y="30" width="138" height="164" rx="9" fill="#0d1124" stroke="#514d9f"/>
+  <g stroke="#0d1124" stroke-width="3"><path d="M132 45h32v29h-32z" fill="#25d4f3"/><path d="M164 45h32v29h-32z" fill="#25d4f3"/><path d="M196 45h32v29h-32z" fill="#25d4f3"/><path d="M164 74h32v29h-32z" fill="#b566ff"/><path d="M196 74h32v29h-32z" fill="#b566ff"/><path d="M132 103h32v29h-32z" fill="#ff64b7"/><path d="M164 103h32v29h-32z" fill="#ff64b7"/><path d="M196 103h32v29h-32z" fill="#ff64b7"/><path d="M132 132h32v29h-32z" fill="#ffd45c"/><path d="M164 132h32v29h-32z" fill="#6eebbd"/><path d="M196 132h32v29h-32z" fill="#6eebbd"/><path d="M132 161h32v29h-32z" fill="#6eebbd"/><path d="M164 161h32v29h-32z" fill="#6eebbd"/><path d="M196 161h32v29h-32z" fill="#6eebbd"/></g>
+  <text x="24" y="32" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">HTML5 TETRIS</text>
+</svg>

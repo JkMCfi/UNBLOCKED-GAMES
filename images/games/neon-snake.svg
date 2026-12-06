@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#25104a"/><stop offset="1" stop-color="#071728"/></linearGradient><linearGradient id="snake"><stop stop-color="#00e5ff"/><stop offset="1" stop-color="#9333ff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7"/></filter></defs>
+  <rect width="360" height="220" rx="18" fill="url(#bg)"/><path d="M0 55h360M0 110h360M0 165h360M60 0v220M120 0v220M180 0v220M240 0v220M300 0v220" stroke="#8b78ff" opacity=".12"/>
+  <path d="M72 166h56v-55h56V55h56" fill="none" stroke="#9333ff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" opacity=".4" filter="url(#glow)"/>
+  <path d="M72 166h56v-55h56V55h56" fill="none" stroke="url(#snake)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="240" cy="55" r="13" fill="#c6fbff"/><circle cx="293" cy="165" r="8" fill="#ff3cac"/><circle cx="293" cy="165" r="19" fill="#ff3cac" opacity=".18"/>
+  <text x="24" y="35" fill="#fff" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="3">NEON SNAKE</text>
+</svg>
