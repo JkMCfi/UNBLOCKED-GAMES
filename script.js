@@ -1203,6 +1203,7 @@
   });
   document.addEventListener("keydown", event => {
     if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") { event.preventDefault(); toggleSearch(true); }
+    if (event.key === "Escape" && document.fullscreenElement) { event.preventDefault(); toggleFullscreen(); }
     if (event.key === "Escape" && !$("#search-panel").hidden) toggleSearch(false);
     if (event.key.toLowerCase() === "f" && route().page === "game" && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) { event.preventDefault(); toggleFullscreen(); }
   });

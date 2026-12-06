@@ -277,7 +277,7 @@ h1,h2,h3,p { margin-top: 0; }
   .recent-list { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .page-heading { padding:39px 0 20px; }
   .filter-panel { gap:8px;padding:10px; }.filter-panel input[type="search"] { flex-basis:100%; }.filter-select { flex:1;min-width:calc(50% - 5px); }
-  .game-layout { padding-top:23px; }.player-topline { display:block; }.player-actions { margin-top:12px; }.game-frame { min-height:320px;aspect-ratio:4/3; }
+  .game-layout { padding-top:23px; }.player-topline { display:block; }.player-actions { margin-top:12px; }.game-frame { width:100%;min-height:0;aspect-ratio:4/3; }
   .player-sidebar { grid-template-columns:1fr; }.player-sidebar h2 { grid-column:auto; }
   .score-row { grid-template-columns:27px minmax(60px,1fr) minmax(55px,.8fr) 58px;gap:6px;padding:11px 2px;font-size:10px; }.score-value { font-size:14px; }.score-date { display:none; }
   .leaderboard-panel,.score-form { padding:15px; }
